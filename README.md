@@ -23,7 +23,7 @@ My Übersicht desktop widgets. This repo **is** the Übersicht widgets folder
 
    ```sh
    mkdir -p ~/Library/Application\ Support/Übersicht
-   git clone https://github.com/work-enhancements/ubersicht-widgets.git \
+   git clone https://github.com/shubhamdhingra007/ubersicht-widgets.git \
      ~/Library/Application\ Support/Übersicht/widgets
    ```
 
