@@ -260,8 +260,8 @@ const ageClass = (mr) => {
   return d > 7 ? "old" : d > 2 ? "stale" : "";
 };
 
-// "andrewjose_99d" -> "andrewjose", "manishaBasra" -> "manisha", "ashley.ryan" -> "ashley".
-// Too short to mean anything (service accounts like "SA-DOM-...") -> full username.
+// "alexchen_99" -> "alexchen", "priyaKumar" -> "priya", "sam.lee" -> "sam".
+// Too short to mean anything (service accounts like "SA-BOT-...") -> full username.
 const firstName = (u) => {
   const first = u.split(/[._\-]/)[0].split(/(?<=[a-z])(?=[A-Z])/)[0];
   return first.length >= 3 ? first.toLowerCase() : u;
